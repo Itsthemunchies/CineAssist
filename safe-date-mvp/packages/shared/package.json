@@ -1,0 +1,13 @@
+{
+  "name": "@safe-date/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "dev": "echo shared-ready",
+    "build": "echo shared-build",
+    "typecheck": "tsc --noEmit"
+  }
+}

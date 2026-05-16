@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Safe Date MVP",
+    "slug": "safe-date-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    }
+  }
+}

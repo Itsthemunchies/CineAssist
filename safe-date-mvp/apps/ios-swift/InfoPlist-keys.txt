@@ -1,0 +1,3 @@
+NSLocationWhenInUseUsageDescription = Safe Date uses location during active sessions to protect you.
+NSMicrophoneUsageDescription = Safe Date listens for your chosen safe phrase during active sessions.
+NSSpeechRecognitionUsageDescription = Safe Date detects your safe phrase to trigger safety actions.
